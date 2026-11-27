@@ -1,0 +1,6 @@
+print(5+8)
+print(5-8)
+print(5*8)
+print(5/8)
+print(1-0.7)
+print(round((1-0.7),2))
